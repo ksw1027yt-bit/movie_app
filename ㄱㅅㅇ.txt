@@ -1,0 +1,40 @@
+git init
+git config --global user.email "ksw1027yt@gmail.com"
+git config --global user.name "ksw1027yt-bit"
+git remote add origin https://github.com/ksw1027yt-bit/movie_app.git
+git add .
+git commit -m "2-2 깃허브에 리액트 앱 업로드 하기"
+git branch -M master
+git push -u origin master
+============================================
+
+깃허브 저장소 확인하기 (선생님)
+https://github.com/ashram7/movie.app
+
+깃허브 저장소 확인하기 (내 저장소)
+https://github.com/ksw1027yt-bit/movie.app
+
+============================================
+git add .
+git commit -m "2-4 리액트 앱 동작 원리"
+git push origin master
+============================================
+
+Ctrl + Shift + P 를 누르고 다음을 입력
+Preferences: open User Settings (JSON)
+{
+	"explorer.confirmDragAndDrop" : false,
+	"liveServer.settings.donotShowInfoMsg": true,
+	"workbench.colorTheme": "Visual Studio Light",
+	"security.workspace.trust.unstrustedFiles": "open",
+
+	"editor.wordWrap": "on",
+	"editor.tabSize" : 4,
+	"editor.insertSpaces": true,
+	"editor.detectindentation": false,
+	"terminal.intrgrated.cursorBlinking":true
+}
+
+git add .
+git commit -m "4-4 슈퍼 똑똑하게 컴포넌트 만들기"
+	

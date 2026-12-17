@@ -21,6 +21,18 @@ class App extends React.Component {
       count: current.count - 1,
     }))
   }
+  //컴포넌트가 처음 화면에 그려지면 실행되는 함수
+  componentDidMount() {
+    console.log('component rendered')
+  }
+  componentDidUpdate() {
+    console.log('I just updated')
+  }
+
+  //안녕, 잔혹한 세상아!
+  componentWillUnmount() {
+    console.log('Goodbye, cruel world')
+  }
   render(){
     return (
       <div>
