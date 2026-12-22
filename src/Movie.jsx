@@ -16,7 +16,7 @@ function Movie({title, year, summary, poster , genres }) {
                         return <li key = {index} className="movie_genre"></li>
                     })}
                 </ul>
-                <p className = "movie_summary">{summary}</p>
+                <p className = "movie_summary">{summary.slice(0,100)}...</p>
             </div>
         </div>
     )
